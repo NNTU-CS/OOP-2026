@@ -1,3 +1,8 @@
+# OOP-2026
+
+<img src="https://img.shields.io/github/commit-activity/m/nntu-cs/OOP-2026?color=lime&style=for-the-badge">
+<img src="https://img.shields.io/github/last-commit/nntu-cs/OOP-2026?color=darkgreen&style=for-the-badge">
+
 |№ |  ФИО | Тема КР | Утверждена | Имя файла | 1 версия | Текущая версия | Статус | Оценка | 
 | -- | ------ |  ----- |  ----- |  ----- |  ----- |  ----- |  ----- |  ----- | 
 | 1 | Гаврилюк Д.А. | Диспетчеризация и Автоматизация систем промышленного электроснабжения  | 01.10 | КР-ГаврилюкДА.pdf |  |  | тема утверждена | 0 | 
